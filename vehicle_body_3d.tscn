@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cd4cdtdpo1p4"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_kkprg"]
+
+[node name="VehicleBody3D" type="VehicleBody3D" unique_id=1829657774]
+physics_material_override = SubResource("PhysicsMaterial_kkprg")

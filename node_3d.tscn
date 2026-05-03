@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bk0lutwjxmtjr"]
+
+[ext_resource type="Script" uid="uid://b1vqxgqctccfv" path="res://addons/zylann.hterrain/hterrain.gd" id="1_noarx"]
+[ext_resource type="Script" uid="uid://dq8tjf7qsftai" path="res://addons/zylann.hterrain/hterrain_texture_set.gd" id="2_a0tk4"]
+
+[sub_resource type="Resource" id="Resource_r3fl7"]
+script = ExtResource("2_a0tk4")
+mode = 0
+textures = [[], []]
+
+[node name="Node3D" type="Node3D" unique_id=1515191585]
+
+[node name="HTerrain" type="Node3D" parent="." unique_id=510248173]
+script = ExtResource("1_noarx")
+_terrain_data = null
+chunk_size = 32
+collision_enabled = true
+collision_layer = 1
+collision_mask = 1
+shader_type = "Classic4Lite"
+custom_shader = null
+custom_globalmap_shader = null
+texture_set = SubResource("Resource_r3fl7")
+render_layers = 1
+cast_shadow = 1
+shader_params/u_ground_uv_scale = 20
+shader_params/u_depth_blending = true
+shader_params/u_triplanar = null
+shader_params/u_tile_reduction = null
+metadata/_custom_type_script = "uid://b1vqxgqctccfv"
